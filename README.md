@@ -29,5 +29,5 @@
  Android 11. Приложение версии 19.31.1
 
 #### Видео/скрин:
- ![Скриншот бага](https://drive.google.com/drive/folders/1AFY5bzpDFWH2o5edv6IXnd_W3EJcE6P1)
+ ![Скриншот бага](https://drive.google.com/file/d/1sQE2lCbc9ztlr2XimOYmf9Sd9QzXMwH5/view?usp=sharing)
 
